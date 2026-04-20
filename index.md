@@ -1,4 +1,3 @@
-https://codevup.com/tools/markdown-to-pdf-resume/
 # Georgiy Derganov
 ## Java Developer
 **Email:** [gderganov@yandex.ru](mailto:gderganov@yandex.ru) | **Phone**: +7 (927) 814-96-02  
@@ -30,6 +29,7 @@ https://codevup.com/tools/markdown-to-pdf-resume/
 ### Yandex Lyceum
 2019 - 2021 | Programming School by Yandex (Python)
 - Graduated with honors [Certificate](https://lms.yandex.ru/certificate/check/?certNumber=200206401&lastName=%D0%94%D0%B5%D1%80%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2)
+
 ### Samara National Research University
 2021 - 2025 |   bachelor informatics and computer engineering
 ### Backend Development School
@@ -41,7 +41,7 @@ https://codevup.com/tools/markdown-to-pdf-resume/
 
 - Project school for children aged 13-18 "Practical Future" – Ulyanovsk (2019)
 - School of the Council of Young Scientists and Specialists "SciencePop" (2022)
-- Gamethon by DevTeam Games DatsMagic (2024-2025) – [Project](https://github.com/notanonymousenough/datamagic-2024) | [Certificate](https://devteam.games/upload/cert_6100261359.pdf)
+- Gamethon by DevTeam Games DatsMagic (2024-2025) – [Project](https://github.com/notanonymousenough/datamagic-2024), [Certificate](https://devteam.games/upload/cert_6100261359.pdf)
 - Tender Hack: Developed smart knowledge base search bar. 3rd place. (2025)
 
 ---
